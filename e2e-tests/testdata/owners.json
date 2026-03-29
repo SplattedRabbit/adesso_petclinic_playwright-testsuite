@@ -1,0 +1,103 @@
+{
+  "George": {
+    "firstName": "George",
+    "lastName": "Franklin",
+    "address": {
+      "street": "110 W. Liberty St.",
+      "city": "Madison"
+    },
+    "phone": "6085551023",
+    "pets": {
+      "Leo": {
+        "name": "Leo",
+        "birthdate": "2010-09-07",
+        "type": "cat"
+      }
+    }
+  },
+  "Betty": {
+    "firstName": "Betty",
+    "lastName": "Davis",
+    "address": {
+      "street": "638 Cardinal Ave.",
+      "city": "Sun Prairie"
+    },
+    "phone": "6085551749",
+    "pets": {
+      "Basil": {
+        "name": "Basil",
+        "birthdate": "2012-08-06",
+        "type": "hamster"
+      }
+    }
+  },
+  "Harold": {
+    "firstName": "Harold",
+    "lastName": "Davis",
+    "address": {
+      "street": "563 Friendly St.",
+      "city": "Windsor"
+    },
+    "phone": "6085553198",
+    "pets": {
+      "Leo": {
+        "name": "Iggy",
+        "birthdate": "2010-11-30",
+        "type": "lizard"
+      }
+    }
+  },
+  "Jean": {
+    "firstName": "Jean",
+    "lastName": "Coleman",
+    "address": {
+      "street": "105 N. Lake St.",
+      "city": "Monona"
+    },
+    "phone": "6085552654",
+    "pets": {
+      "Max": {
+        "name": "Max",
+        "birthdate": "2012-09-04",
+        "type": "cat"
+      },
+      "Samantha": {
+        "name": "Samantha",
+        "birthdate": "2012-09-04",
+        "type": "cat"
+      }
+    }
+  },
+  "Julian": {
+    "firstName": "Julian",
+    "lastName": "Styles",
+    "address": {
+      "street": "Lutherstraße 14",
+      "city": "Jena"
+    },
+    "phone": "1122334455",
+    "pets": {
+      "Tony": {
+        "name": "Tony",
+        "birthdate": "2026-08-06",
+        "type": "robot"
+      }
+    }
+  },
+  "WrongData": {
+    "firstName": "",
+    "lastName": "",
+    "address": {
+      "street": "",
+      "city": ""
+    },
+    "phone": "",
+    "pets": {
+      "EmptyPet": {
+        "name": "",
+        "birthdate": "2026-08-06",
+        "type": "cat"
+      }
+    }
+  }
+}

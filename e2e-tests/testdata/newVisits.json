@@ -1,0 +1,22 @@
+{
+  "Leo": {
+    "date": "2010-09-07",
+    "description": "The Day he was born!"
+  },
+  "firstBasil": {
+    "date": "2010-09-07",
+    "description": "The Day he was born!"
+  },
+  "secondBasil": {
+    "date": "2010-12-07",
+    "description": "The Day he died!"
+  },
+  "pastDate": {
+    "date": "2025-12-07",
+    "description": "This Visit was in the past!"
+  },
+  "invalidData": {
+    "date": "",
+    "description": "No Date was provided"
+  }
+}

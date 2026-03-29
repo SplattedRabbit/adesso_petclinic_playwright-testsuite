@@ -1,0 +1,12 @@
+{
+  "Jimmy": {
+    "name": "Jimmy",
+    "birthdate": "2025-10-18",
+    "type": "cat"
+  },
+  "notBorn": {
+    "name": "Nobby",
+    "birthdate": "2025-10-18",
+    "type": "cat"
+  }
+}
